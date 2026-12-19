@@ -1,6 +1,7 @@
 #!/usr/bin/env -S nix shell nixpkgs#bash nixpkgs#git nixpkgs#python3 nixpkgs#coreutils --command bash
 
 # The pinned revision is cloned because the fetched tarball lacks the history and tags needed for version discovery.
+# Print unifiCoreVersion and unifiMcpSharedVersion for the two workspace libraries.
 
 set -euo pipefail
 
