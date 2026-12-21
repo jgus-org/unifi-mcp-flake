@@ -1,9 +1,7 @@
 #!/usr/bin/env -S nix shell nixpkgs#bash nixpkgs#git nixpkgs#python3 nixpkgs#coreutils --command bash
 
-# flake-lib artifactHook. flake-lib invokes it with NEW_REV / FLAKE_ROOT / GH_OWNER / GH_REPO.
-# It prints unifiCoreVersion and unifiMcpSharedVersion, the versions hatch-vcs would give the two
-# workspace libraries this recipe builds out of the pinned tree. Needs full history and tags, which
-# the fetched tarball does not carry, so it works in a clone of the pinned revision.
+# The pinned revision is cloned because the fetched tarball lacks the history and tags needed for version discovery.
+# Print unifiCoreVersion and unifiMcpSharedVersion for the two workspace libraries.
 
 set -euo pipefail
 
