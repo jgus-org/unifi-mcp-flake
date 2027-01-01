@@ -1,8 +1,8 @@
 # Auto-managed by `nix run .#update-version`. Manual edits will be overwritten by the next bump.
 {
-  sourceHash = "sha256-vWeBdH6oJj1k6zQAs0wFz94cpKSaTBTzXGQMLpcf4Xw=";
-  sourceRev = "542945e1264c7b1f6e7ed72246869f040e0156e9";
-  unifiCoreVersion = "0.4.152";
-  unifiMcpSharedVersion = "0.7.6";
-  version = "0.65.0";
+  sourceHash = "sha256-cr+6+elV+BblaaHBMRb/AYdSmy+TIYP3vnZTBYtTWSQ=";
+  sourceRev = "023df3057f42a61010dba7cea356344265405fb7";
+  unifiCoreVersion = "0.4.127";
+  unifiMcpSharedVersion = "0.6.59";
+  version = "0.59.0";
 }
